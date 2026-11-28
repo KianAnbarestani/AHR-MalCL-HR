@@ -17,7 +17,7 @@ The ablation and quota-sensitivity results are provided as validated per-seed an
 
 ## Reviewer archive for Access-2026-48966
 
-The reviewer archive is currently **not publicly released**. Its local expected filename, byte count, and SHA-256 are recorded in [`release/reviewer_archive_status.json`](release/reviewer_archive_status.json); redistribution still requires author confirmation, so no release tag or download URL is provided. See [`REVIEWER_ARCHIVE_RELEASE.md`](REVIEWER_ARCHIVE_RELEASE.md) for the permission gate, versioning procedure, and anonymous-download checksum check. Do not infer archive rights from the software license.
+The reviewer archive is authorized for public redistribution under the author-confirmed terms recorded in [`release/reviewer_archive_status.json`](release/reviewer_archive_status.json), but its versioned GitHub Release has not yet been published. The status file records the exact local filename, byte count, and SHA-256; no release tag or download URL is claimed until the asset is uploaded and anonymously verified. See [`REVIEWER_ARCHIVE_RELEASE.md`](REVIEWER_ARCHIVE_RELEASE.md) for the release procedure.
 
 ## Reproduce the packaged analyses
 

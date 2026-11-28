@@ -2,20 +2,22 @@
   "schema_version": 1,
   "artifact": {
     "filename": "Access-2026-48966_Reviewer_Reproducibility.zip",
-    "bytes": 22364656,
-    "sha256": "c1454df7f7bd21cf67d8b8d56c2763766504e32c06b36a8b65749bc05759dc43"
+    "bytes": 22377699,
+    "sha256": "898c2fbe830ecad5a676a6710d3b2212674913d35eb21d35f58d4fff6c8bea34"
   },
   "permission": {
-    "status": "author-confirmation",
-    "license_grant": null,
+    "status": "cleared",
+    "license_grant": "Author-confirmed public redistribution of this exact archive. Project-owned research outputs are authorized for public distribution only, with no additional reuse license; existing software licenses and third-party notices remain in force.",
+    "confirmed_on": "2026-11-29",
+    "confirmed_archive_sha256": "898c2fbe830ecad5a676a6710d3b2212674913d35eb21d35f58d4fff6c8bea34",
     "source_manifest": "REPRODUCIBILITY_AVAILABILITY.json"
   },
   "publication": {
-    "status": "permission_blocked",
+    "status": "authorized_not_published",
     "tag": null,
     "commit": null,
     "release_url": null,
     "download_url": null
   },
-  "note": "The local archive is checksum-identified but is not publicly hosted. Do not describe it as released or link to a public download until redistribution permission is documented."
+  "note": "Public redistribution was authorized for the exact archive SHA-256 recorded above. The GitHub Release has not yet been published or verified; no public download URL is available."
 }

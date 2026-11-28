@@ -45,6 +45,11 @@ def load_and_validate(path: Path) -> dict:
             raise ValueError("blocked status must reflect the unresolved permission record")
         if any(pub.get(k) is not None for k in ("tag", "commit", "release_url", "download_url")):
             raise ValueError("blocked archive must not contain publication URLs or identifiers")
+    elif pub.get("status") == "authorized_not_published":
+        if perm.get("status") != "cleared" or not perm.get("license_grant"):
+            raise ValueError("authorized pending publication requires a recorded author permission")
+        if any(pub.get(k) is not None for k in ("tag", "commit", "release_url", "download_url")):
+            raise ValueError("unpublished archive must not contain publication URLs or identifiers")
     elif pub.get("status") == "published":
         if perm.get("status") != "cleared" or not perm.get("license_grant"):
             raise ValueError("published archive requires a documented permission grant")
@@ -80,10 +85,13 @@ def main() -> int:
             raise ValueError(f"local archive mismatch: bytes={size}, sha256={sha}")
         print(f"local archive verified: {size} bytes; SHA-256 {sha}")
         pub = data["publication"]
-        if pub["status"] == "permission_blocked":
+        if pub["status"] in ("permission_blocked", "authorized_not_published"):
             if args.download:
                 raise ValueError("cannot download an archive that has no public release URL")
-            print("publication blocked: permission confirmation is still required; no public URL is recorded")
+            if pub["status"] == "permission_blocked":
+                print("publication blocked: permission confirmation is still required; no public URL is recorded")
+            else:
+                print("permission confirmed; no public release exists yet; no public URL is recorded")
             return 0
         if args.download:
             request = urllib.request.Request(pub["download_url"], headers={"User-Agent": "AHR-MalCL-release-verifier/1"})
