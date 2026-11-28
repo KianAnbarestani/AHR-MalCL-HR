@@ -91,14 +91,14 @@ Each baseline setting also writes:
 
 After Colab finishes, sync or copy `result_external_baselines/` back into the local project root:
 
-`/home/kian/projects/shz_uni/paper-works/AHR-MalCL/result_external_baselines/`
+`result_external_baselines/`
 
 Do not copy anything into `result/`.
 
 ## 10. Integrate Results Locally
 
 ```bash
-cd /home/kian/projects/shz_uni/paper-works/AHR-MalCL
+cd "$(git rev-parse --show-toplevel)"
 source .venv_stats/bin/activate
 python baseline_suite/integrate_external_baseline_results.py --input-root result_external_baselines
 ```

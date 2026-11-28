@@ -15,6 +15,10 @@ This repository consolidates the current analysis code, reproducibility records,
 
 The ablation and quota-sensitivity results are provided as validated per-seed analyses and provenance records. The package does not include all original run directories, checkpoints, or raw GPU logs. Some manifest and result fields preserve original run-environment paths as provenance labels. They are not repository-relative paths; verify artifacts through the recorded hashes and packaged historical outputs.
 
+## Reviewer archive for Access-2026-48966
+
+The reviewer archive is currently **not publicly released**. Its local expected filename, byte count, and SHA-256 are recorded in [`release/reviewer_archive_status.json`](release/reviewer_archive_status.json); redistribution still requires author confirmation, so no release tag or download URL is provided. See [`REVIEWER_ARCHIVE_RELEASE.md`](REVIEWER_ARCHIVE_RELEASE.md) for the permission gate, versioning procedure, and anonymous-download checksum check. Do not infer archive rights from the software license.
+
 ## Reproduce the packaged analyses
 
 Use Python 3.10 or later. From the repository root, install the analysis and verification requirements:

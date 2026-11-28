@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "artifact": {
+    "filename": "Access-2026-48966_Reviewer_Reproducibility.zip",
+    "bytes": 22364656,
+    "sha256": "c1454df7f7bd21cf67d8b8d56c2763766504e32c06b36a8b65749bc05759dc43"
+  },
+  "permission": {
+    "status": "author-confirmation",
+    "license_grant": null,
+    "source_manifest": "REPRODUCIBILITY_AVAILABILITY.json"
+  },
+  "publication": {
+    "status": "permission_blocked",
+    "tag": null,
+    "commit": null,
+    "release_url": null,
+    "download_url": null
+  },
+  "note": "The local archive is checksum-identified but is not publicly hosted. Do not describe it as released or link to a public download until redistribution permission is documented."
+}

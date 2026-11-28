@@ -96,7 +96,7 @@
 ## 10. Exact Commands To Run Next
 
 ```bash
-cd /home/kian/projects/shz_uni/paper-works/AHR-MalCL
+cd "$(git rev-parse --show-toplevel)"
 source .venv_stats/bin/activate
 python baseline_suite/audit_baseline_coverage.py
 python baseline_suite/run_derpp_baseline.py --config baseline_suite/configs/derpp_ember_k100.json --dry-run

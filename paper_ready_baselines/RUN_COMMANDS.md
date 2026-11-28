@@ -5,7 +5,7 @@ Do not run training commands until the audit and dry-run confirm which baselines
 ## Audit Only
 
 ```bash
-cd /home/kian/projects/shz_uni/paper-works/AHR-MalCL
+cd "$(git rev-parse --show-toplevel)"
 source .venv_stats/bin/activate
 python baseline_suite/audit_baseline_coverage.py
 ```

@@ -5,7 +5,7 @@ Run this locally from the terminal:
 ```bash
 echo "v52-zip - create CLEAN tiny final MalCL baseline Colab package with 3-epoch protocol and in-process tqdm progress bars"
 
-cd /home/kian/projects/shz_uni/paper-works
+PROJECTS_DIR="$(pwd)"  # Run from the directory containing the AHR-MalCL checkout.
 
 rm -rf /tmp/final_malcl_colab_pkg
 rm -f final_malcl_baseline_colab_package.zip
@@ -50,9 +50,9 @@ find /tmp/final_malcl_colab_pkg -type f \( \
 
 cd /tmp/final_malcl_colab_pkg
 
-zip -r /home/kian/projects/shz_uni/paper-works/final_malcl_baseline_colab_package.zip AHR-MalCL
+zip -r "$PROJECTS_DIR/final_malcl_baseline_colab_package.zip" AHR-MalCL
 
-cd /home/kian/projects/shz_uni/paper-works
+cd "$PROJECTS_DIR"
 
 ls -lh final_malcl_baseline_colab_package.zip
 
@@ -69,7 +69,7 @@ fi
 Upload:
 
 ```text
-/home/kian/projects/shz_uni/paper-works/final_malcl_baseline_colab_package.zip
+$PROJECTS_DIR/final_malcl_baseline_colab_package.zip
 ```
 
 to:

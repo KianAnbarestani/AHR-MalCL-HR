@@ -1,6 +1,6 @@
 # External Baseline Claim Safety
 
-Input root: `/home/kian/projects/shz_uni/paper-works/AHR-MalCL/result_external_baselines`.
+Input root: `result_external_baselines`.
 Trusted AHR-MalCL-HR seed rows found: 10.
 External seed-level rows found: 30.
 External parse errors: 0.

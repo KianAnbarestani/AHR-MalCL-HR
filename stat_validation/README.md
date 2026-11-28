@@ -51,7 +51,7 @@ Key outputs:
 From the project root:
 
 ```bash
-cd /home/kian/projects/shz_uni/paper-works/AHR-MalCL
+cd "$(git rev-parse --show-toplevel)"
 
 python3 -m venv .venv_stats
 source .venv_stats/bin/activate

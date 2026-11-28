@@ -1,6 +1,6 @@
 # External Baseline Summary
 
-Input root: `/home/kian/projects/shz_uni/paper-works/AHR-MalCL/result_external_baselines`.
+Input root: `result_external_baselines`.
 
 Forgetting, memory_MB, and model_memory_MB are lower-is-better. Accuracy and F1 metrics are higher-is-better.
 

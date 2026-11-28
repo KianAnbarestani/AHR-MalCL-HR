@@ -75,7 +75,7 @@ python baseline_suite/run_derpp_baseline.py --config baseline_suite/configs/derp
 ## Local Integration After Copy/Sync Back
 
 ```bash
-cd /home/kian/projects/shz_uni/paper-works/AHR-MalCL
+cd "$(git rev-parse --show-toplevel)"
 source .venv_stats/bin/activate
 python baseline_suite/integrate_external_baseline_results.py --input-root result_external_baselines
 ```

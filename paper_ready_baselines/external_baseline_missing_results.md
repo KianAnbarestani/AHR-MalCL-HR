@@ -1,6 +1,6 @@
 # External Baseline Missing Results
 
-Input root: `/home/kian/projects/shz_uni/paper-works/AHR-MalCL/result_external_baselines`.
+Input root: `result_external_baselines`.
 External seed-level rows found: 30.
 Parse errors: 0.
 
