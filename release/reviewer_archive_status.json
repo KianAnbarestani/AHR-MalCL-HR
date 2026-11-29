@@ -13,11 +13,13 @@
     "source_manifest": "REPRODUCIBILITY_AVAILABILITY.json"
   },
   "publication": {
-    "status": "authorized_not_published",
-    "tag": null,
-    "commit": null,
-    "release_url": null,
-    "download_url": null
+    "status": "published",
+    "tag": "v1.0.0",
+    "commit": "fd60af1f71b12ba8d6aa88fd3a5260411b4a11ca",
+    "release_url": "https://github.com/KianAnbarestani/AHR-MalCL-HR/releases/tag/v1.0.0",
+    "download_url": "https://github.com/KianAnbarestani/AHR-MalCL-HR/releases/download/v1.0.0/Access-2026-48966_Reviewer_Reproducibility.zip",
+    "checksum_url": "https://github.com/KianAnbarestani/AHR-MalCL-HR/releases/download/v1.0.0/Access-2026-48966_Reviewer_Reproducibility.zip.sha256",
+    "verified_anonymously_on": "2026-11-29"
   },
-  "note": "Public redistribution was authorized for the exact archive SHA-256 recorded above. The GitHub Release has not yet been published or verified; no public download URL is available."
+  "note": "The public v1.0.0 ZIP supports reanalysis of preserved outputs from the revised 100-run study. Independent retraining is outside its scope. The 100 final Task 11 checkpoints and checksum manifest are available separately at https://drive.google.com/drive/folders/1nNOvNkuX99_gDvieM0lkKN34hvS_OJdW."
 }
